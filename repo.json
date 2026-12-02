@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-scenario-street",
+  "kind": "sound_scenario",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-scenario-street/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-scenario-street/",
+  "status": "planned"
+}
